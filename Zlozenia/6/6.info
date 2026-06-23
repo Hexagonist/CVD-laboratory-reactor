@@ -1,0 +1,52 @@
+Model: Reaktor_sym_koszyk_1.SLDASM
+Project name: Symulacja_reaktor_koszyk_1
+Config name: Domyślna
+Project path: D:\Studia\INŻYNIERKA\CVD_reactor_inz\Zlozenia\6\6.xmlconfig
+Status: Finished
+
+Number of cells:
+    Total cells: 23434
+    Fluid cells: 23434
+    Solid cells: 15635
+    Fluid cells containing solids: 13354
+
+
+Geometry preparation finished: 17:23:11
+Geometry preparation time: 00:00:06
+Solver CPU time: 00:02:02
+Iterations: 144
+Travels: 2.51604
+Physical time: 0.000000e+00 s
+Current time step: 0.000000e+00 s
+Last iteration finished: 17:25:05
+CPU time per last iteration: 00:00:01
+CPU time left: 00:00:05
+Iterations per 1 travel: 58
+
+Goals
+    Name | Unit (SI) | Value           | Progress  | Critetia        | Delta           | Use in convergence
+
+Project details
+    Default fluids: Argon
+    Analysis type: External
+    Heat conduction in solids: Off
+    Radiation: Off
+    Time dependent: Off
+    Gravitational effects: Off
+    Flow type: Laminar and turbulent
+    Cavitation: Off
+    Hign Mach number flow: On
+    Free surface: Off
+    Structural: Off
+    Electromagnetism: Off
+
+System info
+    Product: Flow Simulation 2024  x64 / 6122 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2
+    CAD version: SOLIDWORKS 2024 SP0.1
+    Computer name: DESKTOP-OLAAFMJ
+    User name: Lenovo
+    Operating system: Windows 10 (Version 10.0.19045)
+    Processors: Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
+    Number of cores: 8
+    Memory: 7353 MB / 16218 MB
+

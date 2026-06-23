@@ -1,0 +1,9 @@
+2026-May-27 17:25:06
+Computer name:	DESKTOP-OLAAFMJ
+Number of cores used in calculation:	8
+Configuration name:	Domyślna
+Project name:	Symulacja_reaktor_koszyk_1
+
+Warnings on last iteration: 
+1. A vortex crosses the pressure opening :
+	Boundary Condition : Environment Pressure 2 ; Inlet flow/outlet flow=0.0106416

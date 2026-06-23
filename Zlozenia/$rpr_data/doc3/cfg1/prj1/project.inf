@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<version>1</version>
+	<name>Symulacja_reaktor_koszyk_1</name>
+	<uuid>35b133b4-6a72-4960-a543-af0f5b4eb6fd</uuid>
+	<directory>prj1</directory>
+	<vwr_res_files_dir>6</vwr_res_files_dir>
+	<geom_db_uuid>2e267a6c-6be6-4265-a7c8-7afe37b6d6d0</geom_db_uuid>
+	<gdb_light_uuid>fa91f5c7-8395-4e79-91e3-2148385051b2</gdb_light_uuid>
+	<model_geom_uuid>00d87f68-c17f-44fe-9306-e3ec6110fa49</model_geom_uuid>
+	<template_id/>
+</project>

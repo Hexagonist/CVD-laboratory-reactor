@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<version>1</version>
+	<name>Reaktor_sym_90st</name>
+	<uuid>64c7b8bc-8518-49bb-80c1-2000b858e6e3</uuid>
+	<directory>prj1</directory>
+	<vwr_res_files_dir>5</vwr_res_files_dir>
+	<geom_db_uuid>e9653775-b471-41ef-a249-5af393279312</geom_db_uuid>
+	<gdb_light_uuid>b3fba6dd-6716-4530-879c-aacb176eb8f2</gdb_light_uuid>
+	<model_geom_uuid>99c110f4-5dd7-49bc-a2ba-fb86648b3c59</model_geom_uuid>
+	<template_id/>
+</project>

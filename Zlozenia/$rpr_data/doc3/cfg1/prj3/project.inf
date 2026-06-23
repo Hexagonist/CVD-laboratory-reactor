@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<version>1</version>
+	<name>Test11</name>
+	<uuid>e61262d9-dade-414d-bc6c-a65b5f055360</uuid>
+	<directory>prj3</directory>
+	<vwr_res_files_dir>7</vwr_res_files_dir>
+	<geom_db_uuid>832ec27b-028a-4845-8a1f-2672a8a8ad1f</geom_db_uuid>
+	<gdb_light_uuid>88ee16c7-c94e-4f3d-8b1f-d25772ecda9a</gdb_light_uuid>
+	<model_geom_uuid>a6cde85e-a8cd-4666-bf68-efbb2aba3164</model_geom_uuid>
+	<template_id/>
+</project>

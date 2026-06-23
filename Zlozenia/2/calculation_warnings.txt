@@ -1,0 +1,7 @@
+2025-Nov-08 19:54:42
+Computer name:	DESKTOP-OLAAFMJ
+Number of cores used in calculation:	8
+Configuration name:	Domyślna
+Project name:	Reaktor_sym_2
+
+Warnings on last iteration: 

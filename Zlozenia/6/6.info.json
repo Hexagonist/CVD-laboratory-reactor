@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "model_name": "Reaktor_sym_koszyk_1.SLDASM",
+    "project_name": "Symulacja_reaktor_koszyk_1",
+    "config_name": "Domyślna",
+    "project_path": "D:\\Studia\\INŻYNIERKA\\CVD_reactor_inz\\Zlozenia\\6\\6.xmlconfig",
+    "finished": true,
+    "mesh": {
+        "cells_total": 23434,
+        "cells_fluid": 23434,
+        "cells_solid": 15635,
+        "cells_fluid_containing_solid": 13354
+    },
+    "telemetry": {
+        "prepare_geometry_finished": "17:23:11+0200",
+        "prepare_geometry_total_time": 6,
+        "cpu_time_solver_total": 122,
+        "iteration": 144,
+        "travel": 2.5160369958441375,
+        "phys_time": 0.0,
+        "time_step": 0.0,
+        "last_iteration_finished": "17:25:05+0200",
+        "cpu_time_per_last_iter": 1,
+        "cpu_time_left": 5,
+        "iterations_per_travel": 58
+    },
+    "goals": [],
+    "settings": {
+        "default_fluids": [
+            "Argon"
+        ],
+        "analysis_type": "external",
+        "heat_conduction_in_solids": false,
+        "radiation": false,
+        "time_dependent": false,
+        "gravity": false,
+        "flow_type": "laminar and turbulent",
+        "cavitation": false,
+        "high_mach_number": true,
+        "free_surface": false,
+        "structural": false,
+        "electromagnetism": false
+    },
+    "system_info": {
+        "product_name": "Flow Simulation 2024  x64 / 6122 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2",
+        "cad_version": "SOLIDWORKS 2024 SP0.1",
+        "computer_name": "DESKTOP-OLAAFMJ",
+        "user_name": "Lenovo",
+        "os": "Windows 10 (Version 10.0.19045)",
+        "cpu": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+        "number_of_cores": 8,
+        "memory_avail": 7353,
+        "memory_total": 16218
+    }
+}

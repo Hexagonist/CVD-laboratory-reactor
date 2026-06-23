@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<version>1</version>
+	<name>Reaktor_sym_z_nowym_cisnieniem</name>
+	<uuid>03f8d640-6aae-458f-ba1b-7443342732a6</uuid>
+	<directory>prj1</directory>
+	<vwr_res_files_dir>8</vwr_res_files_dir>
+	<geom_db_uuid>bcde9ea1-4287-44d7-aeac-90cecae98681</geom_db_uuid>
+	<gdb_light_uuid>3e31b42d-cc6c-4492-96d8-e7d4ecaa63b9</gdb_light_uuid>
+	<model_geom_uuid>d9636aeb-cf2d-4ce5-a2e9-055f46f8d707</model_geom_uuid>
+	<template_id/>
+</project>

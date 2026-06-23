@@ -1,0 +1,52 @@
+Model: Reaktor_sym_1.SLDASM
+Project name: Reaktor_sym_2
+Config name: Domyślna
+Project path: D:\Studia\INŻYNIERKA\CVD_reactor_inz\Zlozenia\2\2.xmlconfig
+Status: Finished
+
+Number of cells:
+    Total cells: 18975
+    Fluid cells: 18975
+    Solid cells: 11028
+    Fluid cells containing solids: 10787
+
+
+Geometry preparation finished: 19:52:10
+Geometry preparation time: 00:00:04
+Solver CPU time: 00:02:37
+Iterations: 214
+Travels: 4.01165
+Physical time: 0.000000e+00 s
+Current time step: 0.000000e+00 s
+Last iteration finished: 19:54:41
+CPU time per last iteration: 00:00:01
+CPU time left: 00:00:00
+Iterations per 1 travel: 54
+
+Goals
+    Name | Unit (SI) | Value           | Progress  | Critetia        | Delta           | Use in convergence
+
+Project details
+    Default fluids: Water
+    Analysis type: External
+    Heat conduction in solids: Off
+    Radiation: Off
+    Time dependent: Off
+    Gravitational effects: Off
+    Flow type: Laminar and turbulent
+    Cavitation: Off
+    Hign Mach number flow: On
+    Free surface: Off
+    Structural: Off
+    Electromagnetism: Off
+
+System info
+    Product: Flow Simulation 2024  x64 / 6122 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2
+    CAD version: SOLIDWORKS 2024 SP0.1
+    Computer name: DESKTOP-OLAAFMJ
+    User name: Lenovo
+    Operating system: Windows 10 (Version 10.0.19045)
+    Processors: Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
+    Number of cores: 8
+    Memory: 6651 MB / 16218 MB
+

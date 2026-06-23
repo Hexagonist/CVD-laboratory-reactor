@@ -1,0 +1,1040 @@
+Log started at 08.11.2025	21:13:33
+Number of used processors (NPROC): 8.
+Number of mesh partitions (NPART): 8.
+Total Physical Memory = 15.84 Gb, Available Physical Memory = 5.62 Gb
+Computer name:	DESKTOP-OLAAFMJ
+Operating system:	Windows 10 (Version 10.0.19045)
+
+Commandline:	"D:\Studia\Solidworks\SOLIDWORKS Flow Simulation\BINCFW\efdsolver.exe" /config:"D:\Studia\INŻYNIERKA\CVD_reactor_inz\Zlozenia\5\5.xmlconfig" /guid:03147a42-0a7a-4d1c-8063-37918fed839d /processors:max /m /s /prjnamelm:"Flow Simulation 2024" /prjnamehabout:"Flow Simulation 2024" /companyname:"COSMOS Applications" /prjaliasid:1002 /lang:English /port:56379
+
+SOLIDWORKS 2024 SP0.1
+Flow Simulation 2024  x64 / 6122
+
+Project: D:\Studia\INŻYNIERKA\CVD_reactor_inz\Zlozenia\5\5.xmlconfig
+Configuration name: Domyślna
+Project name: Reaktor_sym_90st
+Problem type: external-type
+Exclude cavities without flow conditions: ON
+NGK: OFF
+MBO: OFF
+-----------------------------------------------------------------------
+Mesher option run = eRunMesherNormal
+-----------------------------------------------------------------------
+
+Mesh generation started:	8.11.2025	21:13:33
+-----------------------------------------------------------------------
+Memory Working Set Current = 14.23 Mb, Memory Working Set Peak = 14.23 Mb
+Memory Private Bytes Current = 16.40 Mb, Memory Private Bytes Peak = 16.40 Mb
+Process Threads Number: 7
+-----------------------------------------------------------------------
+Mesher adjust APD = OFF; AdjustAPD_method=0; N_per_Channel = 0; N2_per_Channel = 0
+Current CPU = 0 sec
+-----------------------------------------------------------------------
+Geometries initialization:
+-----------------------------------------------------------------------
+Loading mesh settings (global/local)...
+-----------------------------------------------------------------------
+Number of geometries from DB: 1
+Geometry(0):
+	Guid = {00000000-0000-0000-0000-000000000000}
+	Fluid..
+	2 Bodies.
+	2 Real bodies.
+	-- Bodyset 0 --
+		Tolerance=3.4671e-05.
+		252 Face(s).
+			252 of b-spline type.
+		0 Face(s) that have no ref faces
+		116 Plane surface(s).
+		100 Cylinder surface(s).
+		16 Cone surface(s).
+		20 Torus surface(s).
+		24990 Triangle(s).
+		Getting triangle connectivities from DB: 0.005 s
+		321 Edge(s).
+			321 of b-spline type.
+		BodyGeom reading: 0.030 s.
+		235 Reference Face(s).
+		23684 Reference Triangles.
+		Getting triangle connectivities from DB (Ref): 0.004 s
+		BodyGeom Ref reading: 0.007 s.
+Geometry(1):
+	Solid.
+	-- Bodyset 1 --
+	Empty
+-----------------------------------------------------------------------
+Number of geometries in task: 2
+	G : 0	Type: Fluid	Bodies: 1		Faces: 252		Edges: 321		Triangles: 24990
+	G : 1	Type: Solid	Bodies: 0		Faces: 0		Edges: 0		Triangles: 0
+Number of bodysets in task: 2
+
+Bodies:     1
+Faces:      252
+Edges:      321
+Triangles:  24990
+-----------------------------------------------------------------------
+BodySet (0):
+	Making hash and connectivity for Bodyset ...
+		CBodyGeom:
+		Hash size: {14, 16, 16}.
+		Mesh size: {14, 4, 4}.
+		Hashing triangles...Ok.
+			axis(0) tr sizes: average=166 max=1089
+			axis(1) tr sizes: average=212 max=2689
+			axis(2) tr sizes: average=213 max=2684
+		Number of t-connected sets:3 (cavity=1)
+		CBodyGeomRef:
+		Hashing triangles...Ok.
+			axis(0) tr sizes: average=1650 max=5504
+			axis(1) tr sizes: average=553 max=7239
+			axis(2) tr sizes: average=563 max=7355
+	0.0328 s.
+Geometries reading and preparing has taken 0.088 s.
+-----------------------------------------------------------------------
+Mapped triangles:
+Hashing rough geometry(bodies) triangulation:
+BodySet (0):
+	Triangles num=24990
+	Triangles box={-0.005 ,0.503801 ,-0.034671 ,0.034671 ,-0.034671 ,0.034671}
+		3d-hash size is 131364 bytes
+BodySet (1):
+no log info (empty stream)
+
+Hashing peculiar surfaces triangles:
+Surface triangles (0):
+	Triangles num=14
+	Triangles box={0.47004 ,0.47004 ,-0.00292478 ,0.00292478 ,-0.003 ,0.003}
+		3d-hash size is 1024 bytes
+Surface triangles (1):
+	Triangles num=19
+	Triangles box={-0.002 ,-0.002 ,-0.00599296 ,0.00595905 ,-0.00599649 ,0.0059485}
+		3d-hash size is 1072 bytes
+
+Mapped triangles processed in 0.023 s.
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Getting sectors:
+Number of sectors: 0
+-----------------------------------------------------------------------
+Current CPU = 0 sec
+-----------------------------------------------------------------------
+Memory Working Set Current = 34.92 Mb, Memory Working Set Peak = 39.25 Mb
+Memory Private Bytes Current = 35.85 Mb, Memory Private Bytes Peak = 40.30 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Checking faces on CD...
+FCD = [0 0 0 0 0 0]
+FCD_conflicts = 0
+Time (check faces on CD)=0.001 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Mesh dimensions:
+				I[0 ]=14
+				I[1 ]=4
+				I[2 ]=4
+
+Comp. domain size:
+				a[0  ]=-0.0474403
+				a[1  ]=0.524205
+				a[2  ]=-0.0575238
+				a[3  ]=0.0504905
+				a[4  ]=-0.0448156
+				a[5  ]=0.0403593
+
+Fluid calculated			1
+Solid calculated			0
+-----------------------------------------------------------------------
+MESH Build started...
+-----------------------------------------------------------------------
+Mesh LEVEL = 5
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+CPT-mode xeps:
+	D / dh / eps [axis=0] = (0.571645, 0.00122642, 1.22642e-06)
+	D / dh / eps [axis=1] = (0.108014, 0.0007887, 7.887e-07)
+	D / dh / eps [axis=2] = (0.0851748, 0.000630469, 6.30469e-07)
+-----------------------------------------------------------------------
+Initial allocation and brick-body-box intersection...OK (0.000 s)
+Initial triangle brick intersection...OK (0.000 s)
+Setting regions (224 / 224)...OK (0.000 s)
+-----------------------------------------------------------------------
+Base mesh info:
+	3D task
+	Nx=14
+	Ny=4
+	Nz=4
+	N(Nx*Ny*Nz) = 56
+	Period    axis=[0, 0, 0]
+	Symmetry  ni=[0 0 0 0 0 0]
+	ZoomingBC ni=[0 0 0 0 0 0]
+	Nx=14
+		x[0]=-0.0474403
+		x[1]=0.000102936
+		x[2]=0.0416531
+		x[3]=0.0832051
+		x[4]=0.124757
+		x[5]=0.166309
+		x[6]=0.207861
+		x[7]=0.249413
+		x[8]=0.28867
+		x[9]=0.327928
+		x[10]=0.367186
+		x[11]=0.406444
+		x[12]=0.445702
+		x[13]=0.484959
+		x[14]=0.524205
+	Ny=4
+		y[0]=-0.0575238
+		y[1]=-0.0287541
+		y[2]=7.81617e-06
+		y[3]=0.0252521
+		y[4]=0.0504905
+	Nz=4
+		z[0]=-0.0448156
+		z[1]=-0.0224026
+		z[2]=5.15839e-06
+		z[3]=0.0201843
+		z[4]=0.0403593
+-----------------------------------------------------------------------
+Input_mesh_settings--------------------------------
+Settings 0----------------
+	Scope: GLOBAL
+	Type:	------MESHER_SETTINGS----------
+	RefAllCells           =0
+	RefFluidCells         =0
+	RefPartCells          =0
+	RefSolidCells         =0
+	l_SSFR(Capture crit)  =5
+	l_curv(Curvature crit)=0
+	l_tol(Tolerance crit) =5
+	  k_tol               =0.001518
+	UseChannelRef         =1
+	  NCR_method          =0
+	  l_NCR               =2
+	  N_gap               =5
+	  Use d_NCR_min       =0
+	  Use d_NCR_max       =0
+	CloseThinSlotsHeight         =0
+	--END_OF_MESHER_SETTINGS-------
+End of input mesh settings-------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 35.24 Mb, Memory Working Set Peak = 39.25 Mb
+Memory Private Bytes Current = 36.00 Mb, Memory Private Bytes Peak = 40.30 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+MMP (msh): locals=5, allc_sz=0.09 MB, used_sz=0.03 MB, blks-min-max=1/3
+MMP (brx): locals=8, allc_sz=0.12 MB, used_sz=0.03 MB, blks-min-max=1/1
+MMP (bcf): locals=0, allc_sz=0.00 MB, used_sz=0.00 MB, blks-min-max=0/0
+MMP (xsl): locals=0, allc_sz=0.00 MB, used_sz=0.00 MB, blks-min-max=0/0
+NxNyNz = [14, 4, 4]
+base_dx=0.0297097; 
+NxNyNz_reverse = [19, 4, 3]
+
+-----------------------------------------------------------------------
+Refining geometries:
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Refining by triangulation...
+Refinement input: 224 bricks
+	Checking crit (224 / 224)...68 marked (0.040 s)
+	Time(refinement): 0.000 s
+Setting regions (544 / 700)...OK (0.000 s)
+	Checking crit (544 / 700)...186 marked (0.034 s)
+	Time(refinement): 0.000 s
+Setting regions (1960 / 2415)...OK (0.000 s)
+	Checking crit (1960 / 2415)...421 marked (0.040 s)
+	Time(refinement): 0.001 s
+Setting regions (4376 / 6244)...OK (0.000 s)
+	Checking crit (4376 / 6244)...654 marked (0.075 s)
+	Time(refinement): 0.001 s
+Setting regions (7816 / 13083)...OK (0.000 s)
+	Checking crit (7816 / 13083)...467 marked (0.142 s)
+	Time(refinement): 0.001 s
+Setting regions (6376 / 18662)...OK (0.000 s)
+	Checking crit (2640 / 18662)...0 marked (0.048 s)
+Refinement result (5 iterations): 18662 bricks (0.391 s)
+Refinement input: 18662 bricks
+	Checking crit (14926 / 18662)...0 marked (0.021 s)
+Refinement result (0 iterations): 18662 bricks (0.022 s)
+Collecting and processing rays:
+	Adding rays...OK (0.003 s)
+	new bricks = 18662 / 18662
+	new rays   = 7459 (x=2643, y=2569, z=2247)
+	Processing rays...
+		Rays process:  0.024 (0.024) s
+		Sort xstacks:  0.001 (0.001) s
+		Put xstacks:   0.005 (0.005) s
+		Total:         0.029 s
+	Correcting rays...
+		Lame vertices: 0.004 (0.016) s
+		Bad rays:      0.000 (0.000) s
+		Emit rays:     0.002 (0.004) s
+		Correct ray f: 0.000 (0.000) s
+		Undef:         0.000 (0.000) s
+		Sum:           0.020 (0.020) s
+		Total:         0.020 s
+	Time (rays): 0.055 s
+Capturing (18662 / 18662)...
+Capturing takes (0.004 s)
+Refining by triangulation takes 0.472 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Refining peculiar surfaces...
+	Surface (0) time: 0.001 s
+	Surface (1) time: 0.000 s
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	new bricks = 0 / 18662
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process:  0.000 (0.000) s
+		Sort xstacks:  0.000 (0.000) s
+		Put xstacks:   0.000 (0.000) s
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+Capturing (0 / 18662)...
+Capturing takes (0.000 s)
+0 surfaces refined
+Refining peculiar surfaces takes 0.003 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Base mesh 1 Refining...
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	new bricks = 0 / 18662
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process:  0.000 (0.000) s
+		Sort xstacks:  0.000 (0.000) s
+		Put xstacks:   0.000 (0.000) s
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+Capturing (0 / 18662)...
+Capturing takes (0.000 s)
+Refinement input: 18662 bricks
+	Checking crit (14926 / 18662)...0 marked (0.000 s)
+Refinement result (0 iterations): 18662 bricks (0.000 s)
+-----------------------------------------------------------------------
+Refining channels...
+FYI: CNarrowChannelRefiner::RefineChannels_PRLL
+FYI: m_iteration_count = 0
+Level1 statistics:
+     level1_cnt_plus[1]=0;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 18662 bricks
+	Time(refinement): 0.000 s
+Setting regions (1808 / 20244)...OK (0.000 s)
+Refinement result (1 iterations): 20244 bricks (0.005 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	new bricks = 1808 / 20244
+	new rays   = 206 (x=0, y=33, z=173)
+	Processing rays...
+		Rays process:  0.000 (0.000) s
+		Sort xstacks:  0.000 (0.000) s
+		Put xstacks:   0.000 (0.000) s
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: 0.001 (0.001) s
+		Bad rays:      0.000 (0.000) s
+		Emit rays:     0.000 (0.000) s
+		Correct ray f: 0.000 (0.000) s
+		Undef:         0.000 (0.000) s
+		Sum:           0.001 (0.001) s
+		Total:         0.001 s
+	Time (rays): 0.003 s
+Capturing (1808 / 20244)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 1
+Level1 statistics:
+     level1_cnt_plus[1]=1808;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 2
+Level1 statistics:
+     level1_cnt_plus[1]=1808;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Level1 statistics:
+     level1_cnt_plus[1]=1808;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+
+-----------------------------------------------------------------------
+U-shapes refinement...
+Refinement input: 20244 bricks
+	Checking crit (16508 / 20244)...48 marked (0.008 s)
+	Time(refinement): 0.000 s
+Setting regions (496 / 20678)...OK (0.000 s)
+	Checking crit (432 / 20678)...14 marked (0.001 s)
+	Time(refinement): 0.000 s
+Setting regions (176 / 20832)...OK (0.000 s)
+	Checking crit (64 / 20832)...0 marked (0.001 s)
+Refinement result (2 iterations): 20832 bricks (0.020 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	new bricks = 658 / 20832
+	new rays   = 197 (x=26, y=86, z=85)
+	Processing rays...
+		Rays process:  0.002 (0.002) s
+		Sort xstacks:  0.000 (0.000) s
+		Put xstacks:   0.000 (0.000) s
+		Total:         0.002 s
+	Correcting rays...
+		Lame vertices: 0.001 (0.002) s
+		Bad rays:      0.000 (0.000) s
+		Emit rays:     0.001 (0.001) s
+		Correct ray f: 0.000 (0.000) s
+		Undef:         0.000 (0.000) s
+		Sum:           0.002 (0.002) s
+		Total:         0.003 s
+	Time (rays): 0.007 s
+Capturing (658 / 20832)...
+Capturing takes (0.002 s)
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Equi Distant Refiner:
+Equi Distant Refiner takes 0.00 s
+-----------------------------------------------------------------------
+
+/-Ray Intersection---------------/ Time	0.205 s
+Calls                7862
+CorrectRay Calls     0
+
+
+
+-----------------------------------------------------------------------
+Refining geometries takes 1.567 s
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 83.11 Mb, Memory Working Set Peak = 83.11 Mb
+Memory Private Bytes Current = 87.71 Mb, Memory Private Bytes Peak = 87.71 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+Defect ray count	0
+-----------------------------------------------------------------------
+CNarrowChannelRefiner::RedistributeLevel1_step_1_new: started...
+	PrePass:                     1808
+	Distribute level_1 on level = 0
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.004 s
+	Groups count = 0
+	Changed level 1 count = 0
+	Distribute level_1 on level = 1
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.001 s
+	Groups count = 5
+	Changed level 1 count = 0
+	Distribute level_1 on level = 2
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.002 s
+	Groups count = 2
+	Changed level 1 count = 0
+	Distribute level_1 on level = 3
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.001 s
+	Groups count = 0
+	Changed level 1 count = 0
+	Distribute level_1 on level = 4
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.000 s
+	Groups count = 0
+	Changed level 1 count = 0
+	Distribute level_1 on level = 5
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.000 s
+	Groups count = 0
+	Changed level 1 count = 0
+	AfterPass:                   1808
+CNarrowChannelRefiner::RedistributeLevel1_step_1_new: finished in 0.013 s
+Level1 statistics:
+     level1_cnt_plus[1]=1808;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+CNarrowChannelRefiner::RedistributeLevel1_step_2: started...
+	PrePass(step2):                     1808
+	Brick chains count: 15390
+	Level 1 changed: 12660 / 20832
+	Sum (level 1 changed): 3677
+	AfterPass(step2):                   4527
+CNarrowChannelRefiner::RedistributeLevel1_step_2: finished in 0.552 s
+Level1 statistics:
+     level1_cnt_plus[1]=4527;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+CNarrowChannelRefiner::RedistributeLevel1_step_3_new: started...
+	PrePass(step3):                     4527
+	Distribute level_1 on level = 0
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.000 s
+	Groups count = 4
+	Changed level 1 count = 0
+	Distribute level_1 on level = 1
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.000 s
+	Groups count = 2
+	Changed level 1 count = 630
+	Distribute level_1 on level = 2
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.001 s
+	Groups count = 2
+	Changed level 1 count = 1474
+	Distribute level_1 on level = 3
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.002 s
+	Groups count = 42
+	Changed level 1 count = 3868
+	Distribute level_1 on level = 4
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.002 s
+	Groups count = 53
+	Changed level 1 count = 5397
+	Distribute level_1 on level = 5
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.001 s
+	Groups count = 73
+	Changed level 1 count = 2890
+	AfterPass(step3):                   18786
+CNarrowChannelRefiner::RedistributeLevel1_step_3_new: finished in 0.010 s
+Level1 statistics:
+     level1_cnt_plus[1]=4527;		level1_cnt_minus[1]=14259
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+MMP (ncr): locals=8, allc_sz=58.59 MB, used_sz=51.89 MB, blks-min-max=22/27
+-----------------------------------------------------------------------
+MSH format builder (Iteration 0)
+-----------------------------------------------------------------------
+Memory Working Set Current = 49.79 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 49.68 Mb, Memory Private Bytes Peak = 108.20 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+Total bricks count: 20832
+-----------------------------------------------------------------------
+MSH (Real Geometry) format constructor:
+	Geom    Count = 2
+	Bodyset Count = 2
+	3D task
+	Getting parser brick sets...OK (0.001 s)
+
+	Min x-stack xeps = 4.76204e-07
+	D / dh / eps [axis=0] = (0.571645, 0.00122681, 1.58735e-07)
+	D / dh / eps [axis=1] = (0.108014, 0.0007887, 1.58735e-07)
+	D / dh / eps [axis=2] = (0.0851748, 0.000630469, 1.58735e-07)
+	Time (xeps): 0.000 s
+Level 5
+	Set (0)  size: 1956
+	Set (0)  time: 0.040 s
+	Set (1)  size: 1956
+	Set (1)  time: 0.042 s
+Level 4
+	Set (0)  size: 3665
+	Set (0)  time: 0.050 s
+	Set (1)  size: 3670
+	Set (1)  time: 0.057 s
+Level 3
+	Set (0)  size: 2532
+	Set (0)  time: 0.025 s
+	Set (1)  size: 2514
+	Set (1)  time: 0.033 s
+Level 2
+	Set (0)  size: 1775
+	Set (0)  time: 0.020 s
+	Set (1)  size: 1776
+	Set (1)  time: 0.021 s
+Level 1
+	Set (0)  size: 475
+	Set (0)  time: 0.002 s
+	Set (1)  size: 475
+	Set (1)  time: 0.002 s
+Level 0
+	Set (0)  size: 19
+	Set (0)  time: 0.000 s
+	Set (1)  size: 19
+	Set (1)  time: 0.000 s
+
+	Spread npq bricks...5 marked (0.002 s)
+
+Result:
+	Bricks number:                        20832
+
+	Memory usage:                         7.019 MB
+	Memory usage (per brick):             0.345 KB
+	Construction time:                    0.301 s
+
+	Topology features:
+	------------------
+	- High quality bricks                   99.98 % (20827)
+	- Medium quality bricks                  0.02 % (5)
+	- Bad quality bricks                     0.00 % (0)
+	- NPQ bricks                             0.23 % (47)
+	- Type-1 bricks                         46.21 % (9627)
+	- Ribs corrected bricks                  0.00 % (0)
+	- Points with geom-info (bricks)         0.03 % (7)
+	- Points with closest-info (bricks)      0.00 % (0)
+	- Triangulated by center (bricks)        0.08 % (16)
+	- Facet w-faces mergings (bricks)        0.00 % (0)
+	- To refine (bricks)                     0.00 % (0)
+	- Points-count                           0.00 % (0)
+	- T-self-intersection-all (bricks)       0.00 % (0)
+	- T-self-intersection-simple (bricks)    0.00 % (0)
+	- T-self-intersection-complex (bricks)   0.00 % (0)
+	- NPQ by reason 1 u-shape                0.00 % (0)
+	- NPQ by reason 2 tri-by-ctr             0.05 % (11)
+	- NPQ by reason 3 ray-correction         0.00 % (0)
+	- NPQ by reason 4 t-self-intersection    0.00 % (0)
+	- NPQ by reason 5 non-good               0.02 % (5)
+	- NPQ by reason 6 npq-worker             0.00 % (0)
+
+-----------------------------------------------------------------------
+Memory Working Set Current = 65.65 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 66.39 Mb, Memory Private Bytes Peak = 108.20 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+msh-iterations: 1
+-----------------------------------------------------------------------
+high---q-brick-count =  99.98 % (20832 20827)
+medium-q-brick-count =   0.02 % (20832 5)
+bad----q-brick-count =   0.00 % (20832 0)
+np-----q-brick-count =   0.25 % (20832 52)
+-----------------------------------------------------------------------
+Free brick parser storage...OK(0.002 s)
+-----------------------------------------------------------------------
+Memory Working Set Current = 63.27 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 64.53 Mb, Memory Private Bytes Peak = 108.20 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+MSH --> BCF format (Iteration 0)...
+BCF collector...(remove mode=0)
+	Time (alloc counter per brick): 0.001 s
+	Brick    count: 20832
+	Av.f all count: 20413
+	Av.s all count: 11975
+	Av.f pid count: 11144
+	Av.s pid count: 10039
+	Faces fs count: 22497
+	Faces ff count: 0
+	Faces ss count: 0
+	Faces bb count: 0
+	Faces fe count: 910
+	Faces se count: 0
+	Faces fw count: 23407
+	Faces af count: 63477
+	Faces as count: 32771
+	Time (all count): 	0.007 s
+	Time (bcf alloc): 	0.003 s
+	Time (shifts alloc): 	0.001 s
+	Time (shifts init): 	0.001 s
+	Time (bcf fill): 	0.012 s
+	Time (add av to faces): 0.000 s
+	Time (add faces to av): 0.005 s
+Time (bcf collect): 		0.031 s
+	AV checker...
+		Hole marker...
+	Front spread algorithm. Partition count = 8
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.006 s
+	Time (front spread): 0.006 s
+			Subdomains:               2.
+			Subdomains (cond):        2.
+			Time (subdomain constructors): 0.007 s.
+			Time (potential-hole marking): 	0.002 s
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.003 s
+			Hole av set size = 0
+			Hole checking...
+			Time (hole checking): 0.000 s.
+			0 av(s) are marked to fill 0 subdomain holes.
+		Time (hole marker): 0.015 s.
+	Time (check av): 	0.027 s
+	Subdomain checker...
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.012 s
+		Subdomains construction time: 0.012 s.
+		Subdomains sort time: 0.000 s.
+			Subdomain 0 (geom_ind=0): 11576 av
+			Subdomain 1 (geom_ind=0): 8837 av
+			Subdomain 2 (geom_ind=1): 11568 av
+			Subdomain 3 (geom_ind=1): 407 av
+		gi: 0, real bodies: 2
+		gi: 0, subdomains:  2
+		gi: 1, real bodies: 0
+		gi: 1, subdomains:  2
+		Defect subdomains: 0
+	Time (check subdoms): 	0.015 s
+Time (bcf iteration total): 	0.074 s
+	Sum of fw-nb: 		11198
+	Time (fw-nb): 		0.007 s
+	Fixed mutual fw-nb:     11198 (bb: 0)
+	Time (fw-nb mutual): 	0.005 s
+	Time (fw-nb sort): 	0.002 s
+	Fw-opt BEFORE total:    23407 (fs=22497, ff=0, ss=0)
+	Fw-opt AFTER  total:    19061 (fs=18151, ff=0, ss=0, failed fw/br=7/0, big_curv=19, big_poly=0)
+	Fw-opt RESULT:          4346 (res/(fs+ff+ss) = 19.32 %)
+	Time (fw-opt): 		0.012 s
+	Time (fw-re-order): 	0.003 s
+	Sum of fw-nb: 		39616
+	Time (fw-nb): 		0.045 s
+	Fixed mutual fw-nb:     39616 (bb: 0)
+	Time (fw-nb mutual): 	0.006 s
+	Time (fw-nb sort): 	0.002 s
+	Time (rfd fix): 	0.000 s
+	Time (av convexity): 	0.013 s
+	Time (av small volume): 0.001 s
+	Time (diagonal fw-nb): 	0.116 s
+	Fixed mutual fw-nb:     0 (bb: 0)
+	Time (fw-nb mutual): 	0.004 s
+	Time (fw-nb sort): 	0.001 s
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.003 s
+	Fluid subdomains: 2
+	Faces fw-nb diff sd:    0
+	Time (fw-nb diff sd): 	0.004 s
+Time (bcf calc): 		0.227 s
+-----------------------------------------------------------------------
+Time (bcf total): 		0.302 s
+-----------------------------------------------------------------------
+bcf-iterations: 1
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Mega-cv constructor for fluid...
+	 167 av's is treated as thin
+Relative size generator (threshold = 0.05)...
+	Iteration 1 (small cluster count = 1151)
+	Iteration 2 (small cluster count = 691)
+	Iteration 3 (small cluster count = 317)
+	Iteration 4 (small cluster count = 163)
+	Iteration 5 (small cluster count = 95)
+	Iteration 6 (small cluster count = 60)
+	Iteration 7 (small cluster count = 32)
+	Iteration 8 (small cluster count = 17)
+	Iteration 9 (small cluster count = 9)
+	Iteration 10 (small cluster count = 3)
+	Iteration 11 (small cluster count = 2)
+	Iteration 12 (small cluster count = 0)
+	 1077 mega-cv's generated
+	 131 mega-cv's removed
+Relative size generator is completed OK (0.018 s)
+Apply fa-rules to mega-cv clusters fixes...
+	Fa-rule violation fixes:       46 of       53 (total cluster# =      983)
+OK (0.008 s)
+There are 76 clusters with nbrs connected in more than one axis
+Convert clusters:
+	 960 mega-cv's total
+Mega-cv count: 960
+Time (mega-cv fill): 	0.003 s
+WARNING! Mega-cv normal-direction rule violation counts: rule-I = 6, rule-II = 1
+Time (mega-cv total): 	0.035 s
+-----------------------------------------------------------------------
+Mixing plane rotation regions: NO.
+Sliding mesh rotation regions: NO.
+Fluid/fluid faces: NO.
+-----------------------------------------------------------------------
+Memory Working Set Current = 83.18 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 105.05 Mb, Memory Private Bytes Peak = 108.20 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+----------------------------------------------------------
+BCF --> BCF.GEOMSUBDOM (bridge arrays):
+MESH (0):
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.002 s
+	Fluid Subdom Constructor: 2 subdom(s).
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.002 s
+	Solid Subdom Constructor: 2 subdom(s).
+	Front spread algorithm. Partition count = 8
+	Time (front spread): 0.000 s
+	Net Asm Subdom Constructor: 0 subdom(s).
+	GEOMSUBDOM (0): gi=0 Fluid av=11576 cv=11080 fa=35912 fw=12108 V=4.478888e-03
+	Cache data...OK
+	GEOMSUBDOM (1): gi=0 Fluid av=8837 cv=7871 fa=27565 fw=6953 V=5.725597e-04
+	Cache data...OK
+	GEOMSUBDOM (2): gi=1 Solid av=11568 cv=11568 fa=31972 fw=17137 V=2.076199e-04
+	Cache data...OK
+	GEOMSUBDOM (3): gi=1 Solid av=407 cv=407 fa=799 fw=1014 V=1.279249e-07
+	Cache data...OK
+	Setting nb of w-faces...OK (0.007 s).
+	Correcting nb of w-faces...
+	Time(correct_fw_nb)=0.006 s
+
+MESH (0) checking:
+	GEOMSUBDOM (0):fa_s=0.9811736306130572 fw_s=0.3203408459943634 fw_nb=95460
+	              :d_const(5998)=8.30179e-10 d_linear(5543)=2.54039e-09
+	GEOMSUBDOM (1):fa_s=0.3100436634801848 fw_s=0.0685776017596494 fw_nb=54558
+	              :d_const(7338)=1.93491e-10 d_linear(3398)=4.67382e-10
+	GEOMSUBDOM (2):fa_s=0.1356823085311097 fw_s=0.1488781114214898 fw_nb=134938
+	              :d_const(7820)=5.30857e-09 d_linear(10744)=5.40035e-09
+	GEOMSUBDOM (3):fa_s=0.0002256817922359 fw_s=0.0007687870931003 fw_nb=7974
+	              :d_const(8)=5.69437e-09 d_linear(39)=1.19843e-08
+MESH (0) checking: OK.
+Time (MDS): 	0.057 s
+----------------------------------------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 95.32 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 117.30 Mb, Memory Private Bytes Peak = 117.30 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+BCF CHECKSUM DATA (Mesh 0):
+
+WARNING! 495 w-face(s) without RefFacesData.
+BRICK |Level1| Sum:               18786
+FACE_A Area Sum:   G.Fluid        1.2912172940932423
+FACE_A Area Sum:   G.Solid        0.1359079903233456
+FACE_W Area Sum:                  0.3889184477540127
+FACE_W Nb   Sum:                  150018
+FACE_W min curvatures sum:        -439465.77793062
+FACE_W max curvatures sum:        12583165.49401093
+AV Max Disbalance(Const) :        5.69437e-09 (cid=1737, t={178, 63, 46}, avid=21147, pid=647)
+AV Max Disbalance(Linear):        1.74786e-08 (cid=1801, t={186, 63, 46}, avid=1838, pid=803)
+-----------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------
+MESHER TOPOLOGY DATA:
+
+BRICKS: Total                 20832
+BRICKS: Fluid                 18896
+BRICKS: Fluid Partial         9627
+BRICKS: Type 1                9627
+BRICKS: Max AV number         4
+BRICKS: |level1| sum          18786
+
+
+AV:     G.Total               32388
+AV:     G.Fluid               20413
+AV:     G.Solid               11975
+
+AV:     G.Fluid Thin Profile    2.00 % (408)
+AV:     G.Solid Thin Profile   12.67 % (1517)
+
+AV:     G.Fluid Thin For Mega   0.82 % (167)
+AV:     G.Solid Thin For Mega   9.15 % (1096)
+
+AV:     G.Fluid Non-Convex     16.52 % (3373)
+AV:     G.Solid Non-Convex     19.87 % (2379)
+
+AV:     G.Fluid Non-Ess-Convex     12.61 % (2574)
+AV:     G.Solid Non-Ess-Convex     17.15 % (2054)
+
+FACE_A: G.Fluid          (af) 63477 (partially opened 23849)
+FACE_A: G.Solid          (as) 32771 (partially opened 22230)
+
+FACE_W: G.Total                 19061       Brick/Bound
+FACE_W: G.Fluid/Solid    (fs_g) 18151       0           
+FACE_W: G.Fluid/Fluid    (ff_g) 0           0           
+FACE_W: G.Solid/Solid    (ss_g) 0           0           
+FACE_W: G.Fluid/Void     (fv_g) 0           0           
+FACE_W: G.Fluid/External (fe_g) 910
+FACE_W: G.Solid/External (se_g) 0
+
+AV/CV max fa count (on brick side):9
+AV/CV max fw count:                9
+AV/CV max fw poly count:           28
+
+MEMORY: Total                   11.700 MB
+MEMORY: Per Brick               0.575 KB
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Connectivities information:
+	Number of conns: 0
+-----------------------------------------------------------------------
+	Time (gap size): 	0.028 s
+-----------------------------------------------------------------------
+Memory Working Set Current = 95.89 Mb, Memory Working Set Peak = 101.69 Mb
+Memory Private Bytes Current = 117.84 Mb, Memory Private Bytes Peak = 117.84 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Calculating curvature and tolerance criteria...
+Curvature: min=0 (cid=0) max=3.14159 (cid=1872)
+Tolerance: min=0 (cid=0) max=0.00151621 (cid=5890)
+Calculating curvature and tolerance criteria takes 0.266 s
+-----------------------------------------------------------------------
+MESH Build(FS) finished. Time=3.178 s
+-----------------------------------------------------------------------
+Current CPU = 3 sec
+
+Nx=14
+Ny=4
+Nz=4
+Max BRICK Level=5
+Mesh Level=5
+-----------------CModelBodies2MeshMapper::CollectData started -------------------------------
+	Time (collect mesh base data): 0.009 s.
+	Time (collect model bodies mapping): 0.000 s.
+	Time (collect positive bodies mapping): 0.000 s.
+	Time (collect fluid bodies mapping): 0.001 s.
+-----------------CModelBodies2MeshMapper Report -------------------------------
+FluidDomains 2 SolidDomains 2 VoidDomains 0 
+Domains RefIndexes
+----------------- -------------------------------
+	ModelBodies
+Total resolved Bodies 0 BodySets 0
+
+--------------------------------------------------------------------------
+	Positive geometry Bodies
+Total resolved Bodies 2 BodySets 2
+BodySet 0
+	Bodies list:
+			#0	Name: ;	ID: 7670b46e-5579-44e3-93cd-271f17b44656
+	Domains list:mesh type	 (0, 1)		 0 
+
+BodySet 1
+	Bodies list:
+			#0	Name: ;	ID: 68fe7dba-35ae-4d0f-bb4b-8f072c14ddf9
+	Domains list:mesh type	 (0, 1)		 1 
+
+
+--------------------------------------------------------------------------
+	Fluid regions
+Total resolved Bodies 2 BodySets 1
+BodySet 0	Material: Argon; 
+	Bodies list:
+			#0	Name: ;	ID: 7670b46e-5579-44e3-93cd-271f17b44656
+			#1	Name: ;	ID: 68fe7dba-35ae-4d0f-bb4b-8f072c14ddf9
+	Domains list:mesh type	 (0, 1)		 0 		 1 
+
+
+--------------------------------------------------------------------------
+Collect data takes...0.011 s
+-----------------CModelBodies2MeshMapper::CollectData finished successfully-------------------
+Saving initial mesh in: D:\Studia\INŻYNIERKA\CVD_reactor_inz\Zlozenia\5\5.fld .
+Storing results...
+	Estimated CPT size=6.352 MB.
+Write section 436 takes 0.000 s
+Write section 101 takes 0.000 s
+Write section 400 takes 0.002 s
+Write section 437 takes 0.002 s
+Write mesh/bricks section: 0.005 s
+Write section 408 takes 0.064 s
+Write section 427 takes 0.003 s
+Write msh format: 0.067 s
+Write section 406 takes 0.007 s
+Write section 405 takes 0.001 s
+Write section 401 takes 0.031 s
+Write section 402 takes 0.041 s
+Write section 407 takes 0.009 s
+Write section 421 takes 0.046 s
+Write section 404 takes 0.004 s
+Write section 416 takes 0.001 s
+Write section 411 takes 0.002 s
+Write section 413 takes 0.000 s
+Write section 432 takes 0.000 s
+Write plain bcf: 0.143 s
+Write section 448 takes 0.004 s
+Write section 446 takes 0.000 s
+Write section 516 takes 0.000 s
+	Time (write bcf): 0.219 s
+X_STACK_LIST::write_x_stack_list4: started...
+X_STACK_LIST::write_x_stack_list4: finished in 0.007 s
+Storing results takes 0.231 s
+-----------------------------------------------------------------------
+Memory Working Set Current = 108.00 Mb, Memory Working Set Peak = 108.43 Mb
+Memory Private Bytes Current = 129.42 Mb, Memory Private Bytes Peak = 130.09 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+Cleaning memory...
+-----------------------------------------------------------------------
+Start to free mesher data...
+MMP (msh): locals=8, allc_sz=3.24 MB, used_sz=2.91 MB, blks-min-max=8/13
+MMP (brx): locals=8, allc_sz=15.32 MB, used_sz=13.54 MB, blks-min-max=17/18
+MMP (bcf): locals=8, allc_sz=22.30 MB, used_sz=21.08 MB, blks-min-max=16/37
+MMP (xsl): locals=8, allc_sz=1.16 MB, used_sz=0.97 MB, blks-min-max=5/6
+Free xsl...            OK	Time=0.000 s
+Free ray collector...  OK	Time=0.000 s
+Free ray intersector...OK	Time=0.000 s
+Free body sets...      OK	Time=0.006 s
+Free Geometry DB takes 0.000 s
+Free mesh conn...      OK	Time=0.000 s
+Free geomsd...         OK	Time=0.000 s
+Free mbricks...        OK	Time=0.000 s
+Free hash info...      OK	Time=0.000 s
+Free bricks-x...       OK	Time=0.000 s
+Free bcf...            OK	Time=0.002 s
+Free mesh h...         OK	Time=0.000 s
+Free bricks arr..      OK	Time=0.000 s
+Free bricks tree...    OK	Time=0.000 s
+Free mesh pools...     OK	Time=0.010 s
+Free bodies mapper...  OK	Time=0.000 s
+Free geom crits...     OK	Time=0.000 s
+Free cpt regions...    OK	Time=0.000 s
+Free peculiar surfs... OK	Time=0.000 s
+Free sw-geometries...  OK	Time=0.000 s
+Total free mesher data time: 0.021 s
+-----------------------------------------------------------------------
+Copying... OK
+CPT size=4.187 MB (4389878 bytes).
+Mesh generation normally finished at	8.11.2025	21:13:37
+Mesher CPU = 4 sec
+Mesher is finished at	8.11.2025	21:13:37
+-----------------------------------------------------------------------
+Memory Working Set Current = 43.51 Mb, Memory Working Set Peak = 108.43 Mb
+Memory Private Bytes Current = 63.31 Mb, Memory Private Bytes Peak = 130.09 Mb
+Process Threads Number: 14
+-----------------------------------------------------------------------
+Algebra Pool      : mem_usage = 0.38 Mb, allocated count = 0
+-----------------------------------------------------------------------
+Memory Working Set Current = 43.25 Mb, Memory Working Set Peak = 108.43 Mb
+Memory Private Bytes Current = 63.00 Mb, Memory Private Bytes Peak = 130.09 Mb
+Process Threads Number: 14
+Process Threads Number Peak: 14
+-----------------------------------------------------------------------
+Log ended at 08.11.2025	21:13:37
